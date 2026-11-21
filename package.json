@@ -1,0 +1,15 @@
+{
+  "name": "anyrouter-workflow",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Multi-step AI workflow starter built on AnyRouter",
+  "main": "./src/workflow.mjs",
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": ["anyrouter", "workflow", "agents", "starter", "openai-compatible"],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
