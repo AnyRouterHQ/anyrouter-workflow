@@ -3,7 +3,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 A small starter for multi-step AI workflows on
-[AnyRouter](https://anyrouter.dev). Each step is a prompt, an optional model and
+[AnyRouter](https://anyrouter.dev/?utm_source=github&utm_medium=readme&utm_campaign=anyrouter-workflow). Each step is a prompt, an optional model and
 a name. Steps run in order, and each one sees the previous answer, so a
 classify-then-draft pipeline is a few lines.
 
@@ -47,7 +47,7 @@ step's answer. A step can pin a model with `model`, otherwise it uses
 `anyrouter/auto`, which routes to a capable model.
 
 For structured answers, send state and typed questions through the
-[Decisions API](https://anyrouter.dev/docs/api-reference/systemone) instead of a
+[Decisions API](https://anyrouter.dev/docs/api-reference/systemone?utm_source=github&utm_medium=readme&utm_campaign=anyrouter-workflow) instead of a
 chat prompt. See the
 [decisions app](https://github.com/AnyRouterHQ/anyrouter-decisions-app) for a
 working example.
@@ -65,7 +65,7 @@ forward, and that a look-alike base URL is refused.
 ## Notes
 
 - Free models cost no credits and have request limits;
-  see the [current free limits](https://anyrouter.dev/docs/features/free-tier).
+  see the [current free limits](https://anyrouter.dev/docs/features/free-tier?utm_source=github&utm_medium=readme&utm_campaign=anyrouter-workflow).
 - Bring-your-own-key routes through your own provider keys at `$0` markup.
 - AnyRouter retries a failed upstream automatically, so a step does not need its
   own retry loop.
